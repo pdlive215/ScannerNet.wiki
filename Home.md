@@ -8,7 +8,7 @@ The `README.md` contains software requirements, installation instructions, and b
 
 `second.pytorch` contains the following files:
 
-`images/` contains three images displayed in the README
+`images/` contains three images displayed in the README  
 `second/` contains the SECOND repository proper  
 `torchplus/`  
 `.gitignore`  
